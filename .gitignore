@@ -1,0 +1,6 @@
+# Generated QA renders and local extraction artefacts
+.qa_*/
+extracted_text/
+__pycache__/
+*.pyc
+.DS_Store
